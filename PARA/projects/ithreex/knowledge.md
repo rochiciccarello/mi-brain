@@ -73,4 +73,5 @@ Estas planillas son de seguimiento operativo **vivo** — se actualizan constant
 ## Archivos de referencia
 - `recursos/FP02-Operaciones-Rev09.md` — síntesis estructurada completa del proceso operativo FP02 (última revisión completa disponible; Rev10 está en redacción).
 - `recursos/PIA-Politica-IA-Rev00.md` — síntesis estructurada completa de la política de gobierno de IA (base de la Rev03 vigente).
+- `recursos/Manual_de_Usuario_ABLE_estilo_PPT.docx` — manual de usuario de ABLE (plataforma de agentes de IThreex), formato manual con estilo de presentación.
 - Fuente original de ambos: Project "IThreex" en Claude.ai (https://claude.ai/project/019e9295-ca7b-72c3-8fae-5f630cfe9157), archivos `FP02 Operaciones Rev09.docx` (391 líneas) y `PIA_Politica_IA_Rev00.docx` (102 líneas). Ante cualquier duda de vigencia, esa es la fuente autoritativa a consultar — la síntesis acá es de referencia de contexto, no reemplaza el documento controlado oficial.
